@@ -40,7 +40,7 @@ iPhone in Malaga, Gaming laptop in Getafe, Premium ultraboook in El Prat, Midran
 
 | Priority | Action | Expected impact | 
 | ---| --- | --- |
-| 1 | Pause the top 5 pairs above the target | It amounts to €313k of the total €615k | Will reduce further capital tied up in inventory from subsequent orders |
+| 1 | Start pause with the top 5 pairs above the target | It amounts to €313k of the total €615k | Will reduce further capital tied up in inventory from subsequent orders |
 
 
 ### Assumptions 
@@ -56,7 +56,7 @@ There are no order table which shows replenishment orders from 2024 to 2025 to d
 
 **What needs further investigation**
 - How much can be saved in capital if there is a pause for the top 5 pairs and the remaining 15 pairs
-- When can we resume replenishment for the paused SKU demand suddenly changes 
+- When can we resume replenishment for the paused SKU if demand suddenly changes 
 
 ### About the data
 From a supply chain database(M1_T1_supply_chain_spain_v2.db) consisting of 5 tables i.e. warehouses, products, sales, inventory and inventory_levels.
