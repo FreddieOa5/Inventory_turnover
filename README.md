@@ -1,5 +1,7 @@
 # Pause 20 pairs: 5 of the 20 pairs hold 51% of the €615k above target
 
+Python(NumPy, Pandas, Matplotlib), SQL
+
 **Executive Summary**
 
 LogiMax sells consumer electronics and small home appliances: 36 products,
